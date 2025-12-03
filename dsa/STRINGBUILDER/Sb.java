@@ -1,0 +1,13 @@
+package dsa.STRINGBUILDER;
+
+public class Sb {
+    public static void main(String[] args) {
+        StringBuilder builder = new StringBuilder();
+        for (int i = 0; i < 26; i++) {
+            char ch = (char) ('a' + i);
+            builder.append(ch);
+        }
+        System.out.println(builder.toString());
+        builder.reverse(); // so here you can add various funcitionality in this
+    }
+}

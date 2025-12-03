@@ -1,0 +1,79 @@
+1.) package is just a folder com.kunal  com is and inside it has a folder
+cannot of have 2 files in a single folder
+2.)you have to specify the folder
+3.) you can import one package into the another message
+only the public files are available  for use
+4.) a.b.c , java util stuff that how its work
+
+
+5.)
+// human is a class  , that gonna be same for all humans
+//  class is a object independent
+// so it does not depends on object
+so such property that is not related to object  is called static properties
+like population it is not realted to the object because  population as whole represent the object
+so it exist only in the class
+whenever you are accessing a reference variable then use like Human.function\
+when a member is declared static then it can be accessed without making the objects
+no object is created you can still use it
+you can create static  method also
+
+
+6.) so then in comes to public static void main
+what does it mean
+it does not required object to run
+
+
+
+static
+
+Means the method belongs to the class itself, not an object.
+
+JVM can call this method without creating an object of the class.
+
+so to run a program in java you need a class and class need an object
+but without object we cannot run anything so to run we write public static void main
+static means not dependent on the object only dependent on the class
+
+But at the start of the program, no object exists yet!
+🔥 Correct — when the JVM starts your program, there are no objects in memory.
+So it needs a way to call something without creating an object.
+
+
+That’s why we make main() static.
+✅ Because static methods belong to the class, not the object.
+This lets the JVM call it directly using the class name, like:
+inside the static method we cannot use anything that is not static
+we know something which is not static belongs to an object
+
+
+
+non static method belong to the instance
+the non static method does not have any kind of restriction
+so object is neededd for the non static member
+
+
+
+
+any independent function or method which is  not inside the class cannot be run inside
+the psvm it needed to be static .
+
+🧠 1. Non-static methods belong to objects, not the class
+static = belongs to the class (common to all objects)
+
+If something is shared by all objects,
+ or can work without creating an object, you make it static.
+
+non-static = belongs to objects (unique to each)
+
+If something is different for each object, it must be non-static.
+
+IMPORTANT---> OUTSIDE CLASS CANNOT BE STATIC
+BECASUE IT DOES NOT DEPENDS ON THE OTHER CLASS
+INNER CLASS IS DEPENDENT ON THE OTHER CLASS
+
+what will you do if  only one object is allowed  then we use singleton class
+when  you create an object then it must have an constructer
+so that constructer can be accessed by the other object
+so thats why we use singleton constructer
+\
